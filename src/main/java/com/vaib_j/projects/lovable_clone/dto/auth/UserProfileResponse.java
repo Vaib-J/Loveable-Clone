@@ -1,4 +1,9 @@
 package com.vaib_j.projects.lovable_clone.dto.auth;
 
-public class UserProfileResponse {
+public record UserProfileResponse(
+        Long id,
+        String email,
+        String name,
+        String avatarUrl
+) {
 }

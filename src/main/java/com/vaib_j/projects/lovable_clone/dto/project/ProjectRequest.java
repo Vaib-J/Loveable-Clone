@@ -1,4 +1,6 @@
 package com.vaib_j.projects.lovable_clone.dto.project;
 
-public class ProjectRequest {
+public record ProjectRequest(
+        String name
+) {
 }

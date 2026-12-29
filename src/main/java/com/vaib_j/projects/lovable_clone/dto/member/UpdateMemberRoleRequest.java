@@ -1,4 +1,8 @@
 package com.vaib_j.projects.lovable_clone.dto.member;
 
-public record UpdateRoleRequest() {
+import com.vaib_j.projects.lovable_clone.enums.ProjectRole;
+
+public record UpdateMemberRoleRequest(
+        ProjectRole role
+) {
 }

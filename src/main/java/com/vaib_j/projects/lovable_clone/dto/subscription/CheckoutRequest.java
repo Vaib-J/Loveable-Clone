@@ -1,4 +1,6 @@
 package com.vaib_j.projects.lovable_clone.dto.subscription;
 
-public class CheckoutRequest {
+public record CheckoutRequest(
+        Long planId
+) {
 }

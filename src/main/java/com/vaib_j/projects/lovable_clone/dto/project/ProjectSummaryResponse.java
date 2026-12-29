@@ -1,4 +1,11 @@
 package com.vaib_j.projects.lovable_clone.dto.project;
 
-public class ProjectSummaryResponse {
+import java.time.Instant;
+
+public record ProjectSummaryResponse(
+        Long id,
+        String name,
+        Instant createdAt,
+        Instant updatedAt
+) {
 }

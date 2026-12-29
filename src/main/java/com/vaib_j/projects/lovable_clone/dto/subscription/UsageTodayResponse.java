@@ -1,4 +1,9 @@
 package com.vaib_j.projects.lovable_clone.dto.subscription;
 
-public class UsageTodayResponse {
+public record UsageTodayResponse(
+        Integer tokensUsed,
+        Integer tokensLimit,
+        Integer previewsRunning,
+        Integer previewsLimit
+){
 }

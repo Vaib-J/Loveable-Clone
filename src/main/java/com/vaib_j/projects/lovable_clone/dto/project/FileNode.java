@@ -1,4 +1,12 @@
 package com.vaib_j.projects.lovable_clone.dto.project;
 
-public class FileNode {
+import java.time.Instant;
+
+public record FileNode(
+        String path,
+        Instant modifiedAt,
+        Long size,
+        String type
+
+) {
 }

@@ -1,4 +1,6 @@
 package com.vaib_j.projects.lovable_clone.dto.subscription;
 
-public class PortalResponse {
+public record PortalResponse (
+        String portalUrl
+){
 }
